@@ -2,7 +2,7 @@
 
 [繁體中文](./README.md) | [English](./README.en.md)
 
-This repository documents my C++ programming exercises and learning progress in **Introduction to Programming (C++)**, offered at National Taiwan Ocean University (NTOU) during Fall 2026. Source code and the required test input files are organized by lab number.
+This repository documents my homework, C++ programming exercises, and learning progress in **Introduction to Programming (C++)**, offered at National Taiwan Ocean University (NTOU) during Fall 2026. Source code and required test input files are organized by assignment and lab number.
 
 ## Course Information
 
@@ -31,6 +31,11 @@ The following summaries describe the programming concepts and exercises without 
 | [Lab 5](./lab5/) | Conditional Statements | Equation validation; conditional information printer |
 | [Lab 6](./lab6/) | Repetition Statements | Manhattan-distance grid; match results and win-rate analysis |
 | [Lab 7](./lab7/) | Functions | Texas Poker round simulation; counting poker-hand combinations |
+| [Lab 9](./lab9/) | String Processing | Find the longest input string; parse and evaluate a string expression |
+| [Lab 10](./lab10/) | File I/O | Analyze text-file contents; read a CSV file and calculate GPA |
+| [Lab 11](./lab11/) | Score Statistics and Number Formatting | Calculate score averages; display statistics in different number bases |
+| [Lab 12](./lab12/) | Pointers | Find array minimum and maximum values; check for a palindrome |
+| [Lab 13](./lab13/) | Dynamic Memory and Structures | Reverse and sum an array; calculate the average price of books |
 
 ## Repository Structure
 
@@ -39,6 +44,11 @@ The following summaries describe the programming concepts and exercises without 
 ├── README.md
 ├── README.en.md
 ├── .gitignore
+├── Homework1/
+│   └── hw1.cpp
+├── Homework2/
+│   ├── HW2.cpp
+│   └── maze.txt
 ├── lab1/
 │   ├── lab1_1.cpp
 │   └── lab1_2.cpp
@@ -58,15 +68,32 @@ The following summaries describe the programming concepts and exercises without 
 ├── lab6/
 │   ├── lab6_1.cpp
 │   └── lab6_2.cpp
-└── lab7/
-    ├── input1.txt
-    ├── input2.txt
-    ├── input3.txt
-    ├── lab7_1.cpp
-    └── lab7_2.cpp
+├── lab7/
+│   ├── input1.txt
+│   ├── input2.txt
+│   ├── input3.txt
+│   ├── lab7_1.cpp
+│   └── lab7_2.cpp
+├── lab9/
+│   ├── lab9_1.cpp
+│   └── lab9_2.cpp
+├── lab10/
+│   └── Lab10_Submission/
+│       ├── ex10-1-1.txt
+│       ├── ex10-1.cpp
+│       ├── ex10-2-1.csv
+│       └── ex10-2.cpp
+├── lab11/
+│   ├── ex11-1.cpp
+│   ├── ex11-2.cpp
+│   └── scores.txt
+├── lab12/
+│   ├── ex12-1.cpp
+│   └── ex12-2.cpp
+└── lab13/
+    ├── ex13-1.cpp
+    └── ex13-2.cpp
 ```
-
-> The directory tree reflects Labs 1–7 currently organized in this repository. Additional labs can be added as the course progresses.
 
 ## Development Environment & Usage
 
