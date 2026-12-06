@@ -7,6 +7,12 @@
 a.out
 Midterm/**/[A-C]-[0-9]
 
+# Extensionless compiled executables
+Homework1/hw1
+Homework2/HW2
+**/lab[0-9]_[0-9]
+**/ex[0-9][0-9]-[0-9]
+
 # macOS
 .DS_Store
 
