@@ -24,14 +24,14 @@ The following summaries describe the programming concepts and exercises without 
 
 | Lab | Topic | Exercises |
 | --- | --- | --- |
-| [Lab 1](./lab1/) | Getting Started with C++ | Basic text output and triangle printing using `cout` |
-| [Lab 2](./lab2/) | Literals & Variables | Inverse of a 2×2 matrix; mean and variance of three subject scores |
-| [Lab 3](./lab3/) | IOStream | Rectangle area and perimeter from file input; formatted grade sheet |
-| [Lab 4](./lab4/) | Mathematical Operations | ReLU, Sigmoid, and Softsign activation functions; stellar magnitude difference |
-| [Lab 5](./lab5/) | Conditional Statements | Equation validation; conditional information printer |
-| [Lab 6](./lab6/) | Repetition Statements | Manhattan-distance grid; match results and win-rate analysis |
-| [Lab 7](./lab7/) | Functions | Texas Poker round simulation; counting poker-hand combinations |
-| [Lab 9](./lab9/) | String Processing | Find the longest input string; parse and evaluate a string expression |
+| [Lab 1](./lab01/) | Getting Started with C++ | Basic text output and triangle printing using `cout` |
+| [Lab 2](./lab02/) | Literals & Variables | Inverse of a 2×2 matrix; mean and variance of three subject scores |
+| [Lab 3](./lab03/) | IOStream | Rectangle area and perimeter from file input; formatted grade sheet |
+| [Lab 4](./lab04/) | Mathematical Operations | ReLU, Sigmoid, and Softsign activation functions; stellar magnitude difference |
+| [Lab 5](./lab05/) | Conditional Statements | Equation validation; conditional information printer |
+| [Lab 6](./lab06/) | Repetition Statements | Manhattan-distance grid; match results and win-rate analysis |
+| [Lab 7](./lab07/) | Functions | Texas Poker round simulation; counting poker-hand combinations |
+| [Lab 9](./lab09/) | String Processing | Find the longest input string; parse and evaluate a string expression |
 | [Lab 10](./lab10/) | File I/O | Analyze text-file contents; read a CSV file and calculate GPA |
 | [Lab 11](./lab11/) | Score Statistics and Number Formatting | Calculate score averages; display statistics in different number bases |
 | [Lab 12](./lab12/) | Pointers | Find array minimum and maximum values; check for a palindrome |
@@ -49,40 +49,42 @@ The following summaries describe the programming concepts and exercises without 
 ├── Homework2/
 │   ├── HW2.cpp
 │   └── maze.txt
-├── lab1/
+├── lab01/
 │   ├── lab1_1.cpp
 │   └── lab1_2.cpp
-├── lab2/
+├── lab02/
 │   ├── lab2_1.cpp
 │   └── lab2_2.cpp
-├── lab3/
+├── lab03/
 │   ├── data.txt
 │   ├── lab3_1.cpp
 │   └── lab3_2.cpp
-├── lab4/
+├── lab04/
 │   ├── lab4_1.cpp
 │   └── lab4_2.cpp
-├── lab5/
+├── lab05/
 │   ├── lab5_1.cpp
 │   └── lab5_2.cpp
-├── lab6/
+├── lab06/
 │   ├── lab6_1.cpp
 │   └── lab6_2.cpp
-├── lab7/
+├── lab07/
 │   ├── input1.txt
 │   ├── input2.txt
 │   ├── input3.txt
 │   ├── lab7_1.cpp
 │   └── lab7_2.cpp
-├── lab9/
+├── lab08/
+│   ├── lab8_1.cpp
+│   └── lab8_2.cpp
+├── lab09/
 │   ├── lab9_1.cpp
 │   └── lab9_2.cpp
 ├── lab10/
-│   └── Lab10_Submission/
-│       ├── ex10-1-1.txt
-│       ├── ex10-1.cpp
-│       ├── ex10-2-1.csv
-│       └── ex10-2.cpp
+│   ├── ex10-1-1.txt
+│   ├── ex10-1.cpp
+│   ├── ex10-2-1.csv
+│   └── ex10-2.cpp
 ├── lab11/
 │   ├── ex11-1.cpp
 │   ├── ex11-2.cpp
@@ -105,14 +107,14 @@ The following summaries describe the programming concepts and exercises without 
 Compile and run a program from the repository root:
 
 ```bash
-g++ -std=c++17 lab1/lab1_1.cpp -o lab1_1
+g++ -std=c++17 lab01/lab1_1.cpp -o lab1_1
 ./lab1_1
 ```
 
 For programs reading local input files, run the executable from the appropriate working directory or adjust the relative paths accordingly. For example:
 
 ```bash
-cd lab3
+cd lab03
 g++ -std=c++17 lab3_1.cpp -o lab3_1
 ./lab3_1
 ```

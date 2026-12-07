@@ -24,14 +24,14 @@
 
 | Lab | 主題 | 練習內容 |
 | --- | --- | --- |
-| [Lab 1](./lab1/) | 初識 C++ 與基本輸出 | 輸出指定文字、使用 `cout` 印出三角形 |
-| [Lab 2](./lab2/) | 常數與變數（Literals & Variables） | 計算 2×2 反矩陣、三科成績平均數與變異數 |
-| [Lab 3](./lab3/) | 輸入輸出串流（IOStream） | 從檔案讀取矩形資料並計算面積與周長、格式化成績表 |
-| [Lab 4](./lab4/) | 數學運算（Mathematical Operations） | 計算 ReLU／Sigmoid／Softsign 激活函數、恆星視星等差 |
-| [Lab 5](./lab5/) | 條件判斷（Conditional Statements） | 驗證算式是否正確、依指令選擇輸出資訊 |
-| [Lab 6](./lab6/) | 重複敘述（Repetition Statements） | 產生曼哈頓距離矩陣、統計對戰勝負與勝率 |
-| [Lab 7](./lab7/) | 函式（Functions） | 模擬德州撲克下注回合、計算撲克牌組合數 |
-| [Lab 9](./lab9/) | 字串處理（Strings） | 找出最長輸入字串、解析並計算字串算式 |
+| [Lab 1](./lab01/) | 初識 C++ 與基本輸出 | 輸出指定文字、使用 `cout` 印出三角形 |
+| [Lab 2](./lab02/) | 常數與變數（Literals & Variables） | 計算 2×2 反矩陣、三科成績平均數與變異數 |
+| [Lab 3](./lab03/) | 輸入輸出串流（IOStream） | 從檔案讀取矩形資料並計算面積與周長、格式化成績表 |
+| [Lab 4](./lab04/) | 數學運算（Mathematical Operations） | 計算 ReLU／Sigmoid／Softsign 激活函數、恆星視星等差 |
+| [Lab 5](./lab05/) | 條件判斷（Conditional Statements） | 驗證算式是否正確、依指令選擇輸出資訊 |
+| [Lab 6](./lab06/) | 重複敘述（Repetition Statements） | 產生曼哈頓距離矩陣、統計對戰勝負與勝率 |
+| [Lab 7](./lab07/) | 函式（Functions） | 模擬德州撲克下注回合、計算撲克牌組合數 |
+| [Lab 9](./lab09/) | 字串處理（Strings） | 找出最長輸入字串、解析並計算字串算式 |
 | [Lab 10](./lab10/) | 檔案輸入輸出（File I/O） | 統計文字檔內容、讀取 CSV 並計算 GPA |
 | [Lab 11](./lab11/) | 成績統計與數字格式 | 計算成績平均、以不同進位制輸出統計資訊 |
 | [Lab 12](./lab12/) | 指標（Pointers） | 找出陣列最小值與最大值、判斷回文 |
@@ -49,40 +49,42 @@
 ├── Homework2/
 │   ├── HW2.cpp
 │   └── maze.txt
-├── lab1/
+├── lab01/
 │   ├── lab1_1.cpp
 │   └── lab1_2.cpp
-├── lab2/
+├── lab02/
 │   ├── lab2_1.cpp
 │   └── lab2_2.cpp
-├── lab3/
+├── lab03/
 │   ├── data.txt
 │   ├── lab3_1.cpp
 │   └── lab3_2.cpp
-├── lab4/
+├── lab04/
 │   ├── lab4_1.cpp
 │   └── lab4_2.cpp
-├── lab5/
+├── lab05/
 │   ├── lab5_1.cpp
 │   └── lab5_2.cpp
-├── lab6/
+├── lab06/
 │   ├── lab6_1.cpp
 │   └── lab6_2.cpp
-├── lab7/
+├── lab07/
 │   ├── input1.txt
 │   ├── input2.txt
 │   ├── input3.txt
 │   ├── lab7_1.cpp
 │   └── lab7_2.cpp
-├── lab9/
+├── lab08/
+│   ├── lab8_1.cpp
+│   └── lab8_2.cpp
+├── lab09/
 │   ├── lab9_1.cpp
 │   └── lab9_2.cpp
 ├── lab10/
-│   └── Lab10_Submission/
-│       ├── ex10-1-1.txt
-│       ├── ex10-1.cpp
-│       ├── ex10-2-1.csv
-│       └── ex10-2.cpp
+│   ├── ex10-1-1.txt
+│   ├── ex10-1.cpp
+│   ├── ex10-2-1.csv
+│   └── ex10-2.cpp
 ├── lab11/
 │   ├── ex11-1.cpp
 │   ├── ex11-2.cpp
@@ -105,7 +107,7 @@
 在儲存庫根目錄編譯並執行：
 
 ```bash
-g++ -std=c++17 lab1/lab1_1.cpp -o lab1_1
+g++ -std=c++17 lab01/lab1_1.cpp -o lab1_1
 ./lab1_1
 ```
 
